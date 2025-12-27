@@ -22,11 +22,17 @@ SkyHarvest is an AI-driven platform designed for the non-destructive analysis of
 * `models/`: Architecture and training scripts for maturity detection.
 * `notebooks/`: Exploratory Data Analysis (EDA) and experimental trials.
 * `utils/`: Helper functions for telemetry integration and visualization.
+  
+## Basic Usage
+(Detailed usage instructions and command-line examples will be added as the project matures)
+
+ ## ⚠️ Project Status
+This repository is currently under active development. All rights are reserved. For inquiries regarding use, distribution, or collaboration, please contact the repository owner.
 
 ## 📊 Getting Started
 To get a local copy up and running, follow these steps:
 
 ```bash
-git clone [https://github.com/YourUsername/SkyHarvest.git](https://github.com/YourUsername/SkyHarvest.git)
-cd SkyHarvest
+git clone [https://github.com/riddhiSonkusare19/SkyHarvest-Aerial-Intelligence-for-Mango-Maturity-Analysis.git]
+cd SkyHarvest-Aerial-Intelligence-for-Mango-Maturity-Analysis
 # Installation steps will be updated as the project develops.
