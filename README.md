@@ -1,2 +1,32 @@
-# SkyHarvest-Aerial-Intelligence-for-Mango-Maturity-Analysis
-SkyHarvest is an AI platform for non-destructive mango maturity analysis. Using aerial imaging and computer vision, it automates ripeness detection to optimize harvest timing and reduce waste. Leveraging deep learning and drone-based telemetry, it empowers precision agriculture and enhances export quality worldwide. 🥭🛰️
+# SkyHarvest: Aerial Intelligence for Mango Maturity Analysis 🥭🛰️
+
+SkyHarvest is an AI-driven platform designed for the non-destructive analysis of mango maturity. By combining **aerial imaging**, **computer vision**, and **drone-based telemetry**, the system automates ripeness detection to optimize harvest timing, reduce waste, and improve export quality.
+
+---
+
+## 🚀 Key Features
+* **Aerial Maturity Mapping:** Large-scale orchard analysis using drone-captured imagery.
+* **Non-Destructive Analysis:** High-accuracy ripeness detection without physical fruit contact.
+* **Real-time Telemetry:** Integration of drone flight data with computer vision models.
+* **Precision Harvesting:** Heatmaps and predictive insights to identify the ideal harvest window.
+* **Scalable Architecture:** Designed for diverse mango varieties and orchard layouts.
+
+## 🛠️ Technical Workflow
+1. **Data Acquisition:** Capturing high-resolution aerial images via drone telemetry.
+2. **Preprocessing:** Image stitching, orthomosaic generation, and color normalization.
+3. **Maturity Detection:** Deep learning models classify mangoes into ripeness stages (e.g., Raw, Mature, Overripe).
+4. **Analytics:** Generation of spatial maturity maps for targeted harvesting.
+
+## 📂 Repository Structure
+* `data/`: Sample datasets and preprocessing scripts.
+* `models/`: Architecture and training scripts for maturity detection.
+* `notebooks/`: Exploratory Data Analysis (EDA) and experimental trials.
+* `utils/`: Helper functions for telemetry integration and visualization.
+
+## 📊 Getting Started
+To get a local copy up and running, follow these steps:
+
+```bash
+git clone [https://github.com/YourUsername/SkyHarvest.git](https://github.com/YourUsername/SkyHarvest.git)
+cd SkyHarvest
+# Installation steps will be updated as the project develops.
